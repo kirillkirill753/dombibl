@@ -1,0 +1,229 @@
+C:\Users\User\Desktop\bibl\bibl\bibl\bin\Debug\bibl.exe.config
+C:\Users\User\Desktop\bibl\bibl\bibl\bin\Debug\bibl.exe
+C:\Users\User\Desktop\bibl\bibl\bibl\bin\Debug\bibl.pdb
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\bibl.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\knigi.baml
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\knigiuser.baml
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\vhod.baml
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\knigi.g.cs
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\knigiuser.g.cs
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\vhod.g.cs
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\App.g.cs
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\bibl_MarkupCompile.cache
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\bibl.g.resources
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\bibl.Properties.Resources.resources
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\bibl.csproj.GenerateResource.cache
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\bibl.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\bibl.exe
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\bibl.pdb
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\dobavit.baml
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\dobavit.g.cs
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\udalenie.baml
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\udalenie.g.cs
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\redactirovat.baml
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\redactirovat.g.cs
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\poisk.baml
+C:\Users\User\Desktop\bibl\bibl\bibl\obj\Debug\poisk.g.cs
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\bibl.exe.config
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\bibl.exe
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\bibl.pdb
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\bibl.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\dobavit.baml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\knigi.baml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\knigiuser.baml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\poisk.baml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\redactirovat.baml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\udalenie.baml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\vhod.baml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\dobavit.g.cs
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\knigi.g.cs
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\knigiuser.g.cs
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\poisk.g.cs
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\redactirovat.g.cs
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\udalenie.g.cs
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\vhod.g.cs
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\App.g.cs
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\bibl_MarkupCompile.cache
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\bibl.g.resources
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\bibl.Properties.Resources.resources
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\bibl.csproj.GenerateResource.cache
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\bibl.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\bibl.exe
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\bibl.pdb
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\knigaotkritka.baml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\knigaotkritka.g.cs
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\AngleSharp.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Epub.Net.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\RazorEngine.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Web.Razor.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\AngleSharp.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\RazorEngine.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Web.Razor.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\knigachitat.baml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\knigachitat.g.cs
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\obj\Debug\bibl.csproj.Up2Date
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfiumViewer.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfiumViewer.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.BarCodes.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Charting.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Cryptography.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Quality.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Shared.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Snippets.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.System.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.WPFonts.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Security.Cryptography.Pkcs.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.pdb
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.BarCodes.pdb
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.BarCodes.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Charting.pdb
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Charting.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Cryptography.pdb
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Cryptography.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Quality.pdb
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Quality.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Shared.pdb
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Shared.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.Snippets.pdb
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.System.pdb
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.System.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.WPFonts.pdb
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\PdfSharp.WPFonts.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Security.Cryptography.Pkcs.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\diploms\Кирилл М\bibl\bibl\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\bibl.exe.config
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\bibl.exe
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\bibl.pdb
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\AngleSharp.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Epub.Net.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfiumViewer.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.BarCodes.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Charting.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Cryptography.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Quality.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Shared.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Snippets.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.System.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.WPFonts.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\RazorEngine.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Security.Cryptography.Pkcs.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Web.Razor.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\AngleSharp.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfiumViewer.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.pdb
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.BarCodes.pdb
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.BarCodes.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Charting.pdb
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Charting.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Cryptography.pdb
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Cryptography.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Quality.pdb
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Quality.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Shared.pdb
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Shared.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.Snippets.pdb
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.System.pdb
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.System.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.WPFonts.pdb
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\PdfSharp.WPFonts.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\RazorEngine.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Security.Cryptography.Pkcs.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\System.Web.Razor.xml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\bibl.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\dobavit.baml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\knigachitat.baml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\knigaotkritka.baml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\knigi.baml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\knigiuser.baml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\poisk.baml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\redactirovat.baml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\udalenie.baml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\vhod.baml
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\dobavit.g.cs
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\knigachitat.g.cs
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\knigaotkritka.g.cs
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\knigi.g.cs
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\knigiuser.g.cs
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\poisk.g.cs
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\redactirovat.g.cs
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\udalenie.g.cs
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\vhod.g.cs
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\App.g.cs
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\bibl_MarkupCompile.cache
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\bibl.g.resources
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\bibl.Properties.Resources.resources
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\bibl.csproj.GenerateResource.cache
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\bibl.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\bibl.csproj.Up2Date
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\bibl.exe
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\bibl.pdb
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\x64\pdfium.dll
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\obj\Debug\bibl_Content.g.cs
+C:\Users\User\Desktop\diploms\kirill\bibl\bibl\bin\Debug\x86\pdfium.dll

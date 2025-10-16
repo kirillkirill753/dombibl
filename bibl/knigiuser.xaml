@@ -1,0 +1,166 @@
+﻿<Window x:Class="bibl.knigiuser"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Name="MainWindow"
+        Title="Лысьвенская библиотека" 
+        Height="700" Width="1200"
+        WindowStartupLocation="CenterScreen"
+        Background="#FFF5F2E8">
+
+    <Window.Resources>
+        <DropShadowEffect x:Key="ShadowEffect" 
+                          BlurRadius="15" 
+                          ShadowDepth="3" 
+                          Opacity="0.1" 
+                          Color="#FF000000"/>
+
+        <SolidColorBrush x:Key="PrimaryColor" Color="#FF2A5934"/>
+        <SolidColorBrush x:Key="SecondaryColor" Color="#FFF5F2E8"/>
+        <SolidColorBrush x:Key="AccentColor" Color="#FFD4A56A"/>
+        <SolidColorBrush x:Key="TextColor" Color="#FF2D2D2D"/>
+        <SolidColorBrush x:Key="LightColor" Color="#FFFFFFFF"/>
+
+        <Style TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource TextColor}"/>
+            <Setter Property="FontFamily" Value="Segoe UI"/>
+        </Style>
+
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource PrimaryColor}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="12,8"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}">
+                            <ContentPresenter HorizontalAlignment="Center" 
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <DataTemplate x:Key="BookTemplate">
+            <Border Width="180" Height="280" 
+                    Background="{StaticResource LightColor}" 
+                    Margin="10"
+                    Effect="{StaticResource ShadowEffect}"
+                    Cursor="Hand">
+                <Border.InputBindings>
+                    <MouseBinding MouseAction="LeftClick" 
+                                  Command="{Binding DataContext.OpenDetailsCommand, ElementName=MainWindow}" 
+                                  CommandParameter="{Binding}"/>
+                </Border.InputBindings>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="180"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Image Source="{Binding CoverImage}" 
+                           Stretch="UniformToFill" 
+                           Grid.Row="0"/>
+
+                    <StackPanel Grid.Row="1" Margin="8">
+                        <TextBlock Text="{Binding Title}" 
+                                   FontWeight="SemiBold" 
+                                   TextWrapping="Wrap" 
+                                   MaxHeight="40"
+                                   Margin="0,0,0,4"/>
+                        <TextBlock Text="{Binding Author}" 
+                                   Foreground="#666" 
+                                   FontSize="11"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Row="2" Orientation="Horizontal" 
+                                HorizontalAlignment="Center" 
+                                Margin="0,0,0,8">
+                        <Path Data="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z" 
+                              Fill="{StaticResource AccentColor}" 
+                              Stretch="Uniform" 
+                              Width="12" 
+                              Height="12"
+                              Margin="0,0,4,0"/>
+                        <TextBlock Text="{Binding Rating}" 
+                                   FontSize="11"/>
+                        <TextBlock Text="(" 
+                                   FontSize="11"/>
+                        <TextBlock Text="{Binding ReviewCount}" 
+                                   FontSize="11"/>
+                        <TextBlock Text=")" 
+                                   FontSize="11"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+        </DataTemplate>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Background="{StaticResource PrimaryColor}" 
+                Grid.Row="0" 
+                Padding="20,10">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Text="Лысьвенская библиотека" 
+                           Foreground="White" 
+                           FontSize="20" 
+                           FontWeight="Bold"
+                           VerticalAlignment="Center"/>
+
+                <TextBox x:Name="SearchBox" 
+                         Grid.Column="1" 
+                         Margin="20,0" 
+                         Padding="10" 
+                         FontSize="14"
+                         VerticalContentAlignment="Center"
+                         Background="{StaticResource LightColor}"
+                         Foreground="{StaticResource TextColor}"
+                         BorderThickness="0">
+                    <TextBox.InputBindings>
+                        <KeyBinding Key="Enter" Command="{Binding SearchCommand}"/>
+                    </TextBox.InputBindings>
+                </TextBox>
+
+                <StackPanel Orientation="Horizontal" 
+                            Grid.Column="2" 
+                            HorizontalAlignment="Right">
+                    <Button Content="Популярные" 
+                            Command="{Binding ShowPopularCommand}"/>
+                    <Button Content="Новинки" 
+                            Command="{Binding ShowNewCommand}"/>
+                    <Button Content="Мои книги" 
+                            Command="{Binding ShowMyBooksCommand}"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="20">
+            <ItemsControl x:Name="BooksList" 
+                          ItemsSource="{Binding Books}" 
+                          ItemTemplate="{StaticResource BookTemplate}">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+            </ItemsControl>
+        </ScrollViewer>
+    </Grid>
+</Window>
